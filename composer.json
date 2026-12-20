@@ -16,7 +16,8 @@
         "guzzlehttp/guzzle": ">=6.3"
     },
     "require-dev": {
-        "laravel/framework": "^6.0"
+        "laravel/framework": "^6.0",
+        "phpunit/phpunit": "^10.5"
     },
     "autoload": {
         "psr-4": {
