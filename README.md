@@ -2,6 +2,8 @@ Laravel Message Package
 
 Hi, we support [IpPanel](https://ippanel.com/) and [SmsIr](https://sms.ir/) providers that you can choose which one to use in bitamessage.php. <br>
 **also** you can add new provider there!
+
+Faraz SMS is supported as the `farazsms` driver. Official docs: [https://docs.farazsms.com](https://docs.farazsms.com)
  
 How to install:
 ========
@@ -43,6 +45,16 @@ After publish the package files you must add your provider configuration in .env
 >- BITA_MESSAGE_SMS_IR_V2_ORIGINATOR=your line number
 >
 >- BITA_MESSAGE_SMS_IR_V2_API_KEY=your api key
+>
+> FARAZ SMS
+>
+>- BITA_MESSAGE_FARAZSMS_ENDPOINT=https://api.iranpayamak.com
+>
+>- BITA_MESSAGE_FARAZSMS_ORIGINATOR=your line number
+>
+>- BITA_MESSAGE_FARAZSMS_API_KEY=your api key
+>
+> Set `driver` to `farazsms` in bitamessage.php to use Faraz SMS. Authentication uses the `Api-Key` header.
 
 How To Use:
 -----

@@ -1,5 +1,6 @@
 <?php
 
+use Bita\Message\Service\FarazSmsService;
 use Bita\Message\Service\IpPanelService;
 use Bita\Message\Service\KavenegarService;
 use Bita\Message\Service\SmsIrService;
@@ -33,6 +34,12 @@ return [
         'apiKey' => env('BITA_MESSAGE_KAVENEGAR_API_KEY'),
         'originator' => env('BITA_MESSAGE_KAVENEGAR_ORIGINATOR')
     ],
+    'farazsms' => [
+        'name' => 'FarazSms',
+        'endPoint' => env('BITA_MESSAGE_FARAZSMS_ENDPOINT', 'https://api.iranpayamak.com'),
+        'apiKey' => env('BITA_MESSAGE_FARAZSMS_API_KEY'),
+        'originator' => env('BITA_MESSAGE_FARAZSMS_ORIGINATOR')
+    ],
     'logs' => false,
     'tableName' => 'sms_logs', //default name is sms_logs
     //you can add driver here and set the key in driver
@@ -41,6 +48,7 @@ return [
         'smsir' => SmsIrService::class,
         'smsirv2' => SmsIrV2Service::class,
         'kavenegar' => KavenegarService::class,
+        'farazsms' => FarazSmsService::class,
         'test' => TestService::class
     ]
 ];
